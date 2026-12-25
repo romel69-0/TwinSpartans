@@ -36,6 +36,10 @@ Co-op is **experimental**. [How it works, what is shared and what is not](docs/C
 - **Hundreds of areas, each with its own light.** Press F5 to change the place you stand in and keep it
 - Both games. F6 switches between old and new while you play
 
+> [!IMPORTANT]
+> **Turn on an upscaler: FSR or DLSS.** The ray tracing mod needs one to work well. Without it the new graphics may not show at all.
+> Press **F1** in the game and set **Upscaler** to DLSS (NVIDIA RTX cards) or FSR (any card).
+
 ## Everything else in the box
 
 ![The loader window with its mods](docs/images/loader.jpg)
