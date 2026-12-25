@@ -1,0 +1,27 @@
+obj/
+out/
+release/
+__pycache__/
+*.dll
+*.exe
+*.cso
+*.lib
+*.exp
+*.log
+# game data and personal settings never belong here
+*.wad_ps3
+*.psarc
+*.dds
+*.iso
+active_mods.txt
+coop_friend.txt
+GoW?-ModLoader.ini
+GoW?-ModLoader/mods/
+GoW?-ModLoader/textures/
+GoW?-ModLoader/photos/
+GoW1-ModLoader/background.jpg
+GoW2-ModLoader/background.jpg
+GoW2-ModLoader/*.hlsl
+GoW1-ModEngine/api.js
+GoW-ModLoader.ttf
+port.txt
